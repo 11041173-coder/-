@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>華語教學備課系統</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #334155;
+}
+header {
+  background: linear-gradient(135deg,#a5d8e8,#c9b8e8);
+  text-align: center;
+  padding: 55px 20px;
+  color: #253b55;
+}
+header h1 { font-size: 32px; }
+header p { font-size: 16px; }
+main {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+h2 { color: #526b91; margin-top: 35px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 18px;
+  box-shadow: 0 4px 14px #0000000d;
+  text-decoration: none;
+  color: #334155;
+  transition: .2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #00000018;
+}
+.card .emoji { font-size: 32px; }
+.card h3 { margin-bottom: 8px; }
+.card p { color: #718096; font-size: 14px; }
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #8491a5;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌸 華語教學備課系統</h1>
+  <p>Chinese Language Teaching Toolkit</p>
+  <p>讓華語教學備課更簡單、更有效率！</p>
+</header>
+
+<main>
+  <h2>📚 基礎教學工具</h2>
+  <div class="grid">
+    <a class="card" href="#">
+      <div class="emoji">📖</div>
+      <h3>生詞簡報生成器</h3>
+      <p>快速製作生詞教學簡報提示詞</p>
+    </a>
+    <a class="card" href="#">
+      <div class="emoji">📝</div>
+      <h3>語法簡報生成器</h3>
+      <p>生成語法解說及教學簡報提示詞</p>
+    </a>
+    <a class="card" href="#">
+      <div class="emoji">🎨</div>
+      <h3>生詞圖片生成器</h3>
+      <p>製作生詞示意圖及影片提示詞</p>
+    </a>
+    <a class="card" href="#">
+      <div class="emoji">📚</div>
+      <h3>教材比對資料庫</h3>
+      <p>查詢教材及華語詞彙等級</p>
+    </a>
+    <a class="card" href="#">
+      <div class="emoji">👥</div>
+      <h3>Information Gap</h3>
+      <p>生成資訊差互動工作單</p>
+    </a>
+  </div>
+
+  <h2>✨ 進階自創工具</h2>
+  <div class="grid">
+    <a class="card" href="#">
+      <div class="emoji">🎧</div>
+      <h3>聽力練習生成器</h3>
+      <p>生成對話、聽力題目與測驗</p>
+    </a>
+    <a class="card" href="#">
+      <div class="emoji">✍️</div>
+      <h3>漢字學習助手</h3>
+      <p>認識部件、筆順與形近字</p>
+    </a>
+    <a class="card" href="#">
+      <div class="emoji">💬</div>
+      <h3>情境會話生成器</h3>
+      <p>生成生活情境與角色扮演活動</p>
+    </a>
+  </div>
+</main>
+
+<footer>
+  華語教學備課系統 ｜ Chinese Teaching Toolkit
+</footer>
+
+</body>
+</html>
